@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Suresh Yadav Mathematics Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1 class="title">Suresh Yadav Mathematics Calculator</h1>
+
+    <div class="box">
+
+        <!-- Display -->
+        <div class="display">
+            <input
+                type="text"
+                id="display"
+                readonly
+                placeholder="0"
+            >
+        </div>
+
+        <!-- Buttons -->
+        <div class="keys">
+
+            <p>
+                <button class="button gray" onclick="clearDisplay()">C</button>
+                <button class="button gray" onclick="deleteLast()">DEL</button>
+                <button class="button gray" onclick="addValue('%')">%</button>
+                <button class="button pink" onclick="addValue('/')">/</button>
+            </p>
+
+            <p>
+                <button class="button black" onclick="addValue('7')">7</button>
+                <button class="button black" onclick="addValue('8')">8</button>
+                <button class="button black" onclick="addValue('9')">9</button>
+                <button class="button pink" onclick="addValue('*')">×</button>
+            </p>
+
+            <p>
+                <button class="button black" onclick="addValue('4')">4</button>
+                <button class="button black" onclick="addValue('5')">5</button>
+                <button class="button black" onclick="addValue('6')">6</button>
+                <button class="button pink" onclick="addValue('-')">−</button>
+            </p>
+
+            <p>
+                <button class="button black" onclick="addValue('1')">1</button>
+                <button class="button black" onclick="addValue('2')">2</button>
+                <button class="button black" onclick="addValue('3')">3</button>
+                <button class="button pink" onclick="addValue('+')">+</button>
+            </p>
+
+            <p>
+                <button class="button black" onclick="addValue('0')">0</button>
+                <button class="button black" onclick="addValue('.')">.</button>
+                <button class="button black" onclick="clearDisplay()">AC</button>
+                <button class="button orange" onclick="calculate()">=</button>
+            </p>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
